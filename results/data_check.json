@@ -1,0 +1,23 @@
+{
+  "total_tasks": 840,
+  "by_contract": {
+    "tool": {
+      "train": 360,
+      "dev": 60
+    },
+    "sql": {
+      "train": 360,
+      "dev": 60
+    }
+  },
+  "pool_report": {
+    "read": 1058,
+    "after_verdict_filter": 782,
+    "after_dedupe": 727
+  },
+  "kept_trajectories_tool": 360,
+  "kept_trajectories_sql": 367,
+  "decision_rows_tool": 1040,
+  "decision_rows_sql": 367,
+  "overlap_train_dev": 0
+}
