@@ -1,12 +1,10 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân (Nguyễn Vũ Khanh) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenVuKhanh-2A202603427-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Nguyễn Vũ Khanh (trưởng nhóm) | 2A202603427 | Thực hiện toàn bộ bài lab | chưa |
 
 Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
 
