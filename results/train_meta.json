@@ -1,0 +1,158 @@
+{
+  "config": {
+    "model_id": "Qwen/Qwen3-0.6B",
+    "contracts": [
+      "tool"
+    ],
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": "all-linear",
+    "lr": 0.0002,
+    "epochs": 1.0,
+    "effective_batch": 8,
+    "batch_size": null,
+    "max_length": 1536,
+    "warmup_steps": 10,
+    "seed": 21,
+    "max_rows": null,
+    "out": "adapters/n21-lora",
+    "data": null,
+    "mask": "last"
+  },
+  "device": {
+    "device": "cuda",
+    "precision": "bf16",
+    "note": "NVIDIA A100-SXM4-80GB: Ampere+ → bf16"
+  },
+  "dataset": {
+    "read": 1058,
+    "after_verdict_filter": 782,
+    "after_dedupe": 727,
+    "rows": 1040,
+    "tokens": 1118648,
+    "supervised_tokens": 34400,
+    "supervised_share": 0.0308
+  },
+  "trainable_params": 10092544,
+  "total_params": 606142464,
+  "steps": 130,
+  "wall_s": 271.0,
+  "loss_log": [
+    {
+      "step": 5,
+      "loss": 0.6791
+    },
+    {
+      "step": 10,
+      "loss": 0.4294
+    },
+    {
+      "step": 15,
+      "loss": 0.2286
+    },
+    {
+      "step": 20,
+      "loss": 0.1079
+    },
+    {
+      "step": 25,
+      "loss": 0.0573
+    },
+    {
+      "step": 30,
+      "loss": 0.0171
+    },
+    {
+      "step": 35,
+      "loss": 0.0107
+    },
+    {
+      "step": 40,
+      "loss": 0.0178
+    },
+    {
+      "step": 45,
+      "loss": 0.013
+    },
+    {
+      "step": 50,
+      "loss": 0.0112
+    },
+    {
+      "step": 55,
+      "loss": 0.0041
+    },
+    {
+      "step": 60,
+      "loss": 0.0052
+    },
+    {
+      "step": 65,
+      "loss": 0.0023
+    },
+    {
+      "step": 70,
+      "loss": 0.0094
+    },
+    {
+      "step": 75,
+      "loss": 0.0034
+    },
+    {
+      "step": 80,
+      "loss": 0.0292
+    },
+    {
+      "step": 85,
+      "loss": 0.0267
+    },
+    {
+      "step": 90,
+      "loss": 0.0231
+    },
+    {
+      "step": 95,
+      "loss": 0.0036
+    },
+    {
+      "step": 100,
+      "loss": 0.002
+    },
+    {
+      "step": 105,
+      "loss": 0.001
+    },
+    {
+      "step": 110,
+      "loss": 0.0047
+    },
+    {
+      "step": 115,
+      "loss": 0.0021
+    },
+    {
+      "step": 120,
+      "loss": 0.0025
+    },
+    {
+      "step": 125,
+      "loss": 0.0022
+    },
+    {
+      "step": 130,
+      "loss": 0.0042
+    }
+  ],
+  "hardware_evidence": {
+    "run_id": "\"run_20261207_045058\"",
+    "recorded_at": "2026-12-07T07:11:27",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 79.25,
+    "cuda_version": "13.0",
+    "compute_capability": "8.0",
+    "load_dtype": "bfloat16",
+    "train_precision": "bf16",
+    "split_verified_no_dev_leak": true
+  }
+}
