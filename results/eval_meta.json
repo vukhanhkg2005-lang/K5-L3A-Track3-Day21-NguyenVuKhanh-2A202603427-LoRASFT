@@ -1,0 +1,7 @@
+{
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "eval_dtype_hf": "bfloat16",
+  "k": 3,
+  "n_tool_dev_tasks": 60,
+  "n_sql_dev_tasks": 60
+}
