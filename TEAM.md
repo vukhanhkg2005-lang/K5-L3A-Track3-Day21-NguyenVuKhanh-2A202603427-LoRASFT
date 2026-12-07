@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân (Nguyễn Vũ Khanh) · Lớp: L3A · Repo: K5-L3A-Track3-
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Vũ Khanh (trưởng nhóm) | 2A202603427 | Thực hiện toàn bộ bài lab | chưa |
+| 1 | Nguyễn Vũ Khanh (trưởng nhóm) | 2A202603427 | Thực hiện toàn bộ bài lab | có |
 
 Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
 
